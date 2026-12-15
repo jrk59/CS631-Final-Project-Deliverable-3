@@ -127,7 +127,6 @@ INSERT INTO READING (READID, DID, READSTATUS, VALUE) VALUES
 -- EVENT
 -- ------------------------------------------------------------
 INSERT INTO EVENT (EID, DID, TIMESTAMP, DESCRIPTION) VALUES
-    (12, 42, '2026-12-01 14:24:00', 'Demo Event'),
     (1, 1, '2026-12-01 14:24:00', 'Door locked'),
     (2, 1, '2026-10-18 19:37:00', 'Door unlocked'),
     (3, 1, '2026-11-23 07:50:00', 'Door locked'),
